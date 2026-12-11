@@ -1,0 +1,4 @@
+*.bak.html
+*.bak.docx
+*.json.readme.md
+/.vscode
